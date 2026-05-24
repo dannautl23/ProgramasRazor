@@ -1,0 +1,35 @@
+﻿@page
+@model ProgramasRazor.Pages.Cifrado.CifradoModel
+@{
+    ViewData["Title"] = "Cifrado";
+}
+
+<h2>Cifrado</h2>
+<br>
+<form method="post">
+    <div>
+        <label>Mensaje:</label>
+        <textarea asp-for="Mensaje" rows="3"></textarea>
+    </div>
+    <br>
+    <div>
+        <label>Desplazamiento (n):</label>
+        <input type="number" asp-for="Desplazamiento" min="1" max="24" required />
+    </div>
+    <br>
+    <div>
+        <label>Operación:</label>
+        <select asp-for="Operacion">
+            <option value="cifrar">Cifrar</option>
+            <option value="descifrar">Descifrar</option>
+        </select>
+    </div>
+    <br>
+    <button type="submit">Procesar</button>
+</form>
+
+@if (Model.Procesado)
+{
+    <h3>Resultado:</h3>
+    <p>@Model.Resultado</p>
+}

@@ -1,0 +1,49 @@
+﻿@page
+@model ProgramasRazor.Pages.Estadistica.EstadisticaModel
+@{
+    ViewData["Title"] = "Estadística";
+}
+
+<h2>Arreglo Aleatorio — Estadística</h2>
+<br>
+<form method="post">
+    <button type="submit">Generar nuevo arreglo</button>
+</form>
+
+@if (Model.Calculado)
+{
+    <h4>Arreglo aleatorio:</h4>
+    <table>
+        <tr>
+            @foreach (var n in Model.Arreglo)
+            {
+                <td>@n</td>
+            }
+        </tr>
+    </table>
+    <br>
+    <p>Suma: @Model.Suma</p>
+    <br>
+    <p>Promedio: @Model.Promedio.ToString("F2")</p>
+    <br>
+    <h4>Arreglo ordenado:</h4>
+    <table>
+        <tr>
+            @for (int i = 0; i < Model.Ordenado.Length; i++)
+            {
+                if (i == 9 || i == 10)
+                {
+                    <td style="color:red; font-weight:bold">@Model.Ordenado[i]</td>
+                }
+                else
+                {
+                    <td>@Model.Ordenado[i]</td>
+                }
+            }
+        </tr>
+    </table>
+    <br>
+
+    <p>Moda: @string.Join(" y ", Model.Moda)</p>
+    <p>Mediana: (@Model.Ordenado[9] + @Model.Ordenado[10]) / 2 = @Model.Mediana</p>
+}

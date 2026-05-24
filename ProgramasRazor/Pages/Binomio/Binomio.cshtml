@@ -1,0 +1,46 @@
+﻿@page
+@model ProgramasRazor.Pages.Binomio.BinomioModel
+@{
+    ViewData["Title"] = "Binomio de Newton";
+}
+
+<h2>Expansión (ax + by)^n</h2>
+<br>
+<form method="post">
+    <div>
+        <label>a:</label>
+        <br>
+        <input type="number" step="0.1" asp-for="A" required />
+    </div>
+    <br>
+    <div>
+        <label>b:</label>
+        <br>
+        <input type="number" step="0.1" asp-for="B" required />
+    </div>
+    <br>
+    <div>
+        <label>x:</label>
+        <br>
+        <input type="number" step="0.1" asp-for="X" required />
+    </div>
+    <br>
+    <div>
+        <label>y:</label>
+        <br>
+        <input type="number" step="0.1" asp-for="Y" required />
+    </div>
+    <br>
+    <div>
+        <label>n:</label>
+        <br>
+        <input type="number" asp-for="N" min="0" max="20" required />
+    </div>
+    <br>
+    <button type="submit">Calcular</button>
+</form>
+
+@if (Model.Calculado)
+{
+    <h3>Resultado total: @Model.Resultado.ToString("F4")</h3>
+}

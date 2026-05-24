@@ -1,0 +1,68 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ProgramasRazor
+build_property.RootNamespace = ProgramasRazor
+build_property.ProjectDir = C:\Users\danna\Desarrollo Web Integral\ProgramasRazor\ProgramasRazor\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 10.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\danna\Desarrollo Web Integral\ProgramasRazor\ProgramasRazor
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Binomio/Binomio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQmlub21pb1xCaW5vbWlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Cifrado/Cifrado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2lmcmFkb1xDaWZyYWRvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Estadistica/Estadisticas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXN0YWRpc3RpY2FcRXN0YWRpc3RpY2FzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/IMC/IMC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSU1DXElNQy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/danna/Desarrollo Web Integral/ProgramasRazor/ProgramasRazor/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-skybxnhick
